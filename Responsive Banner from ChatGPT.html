@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradient Banner - ChatGPT</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f7fb;
+    }
+
+    .banner {
+      width: 100%;
+      max-width: 1000px;
+      padding: 80px 40px;
+      text-align: center;
+      color: #fff;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #7b3fe4, #6ec6ff);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      animation: fadeInUp 1s ease-out forwards;
+      opacity: 0;
+    }
+
+    .banner h1 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+
+    .banner p {
+      font-size: 1.25rem;
+      margin-bottom: 40px;
+      opacity: 0.9;
+    }
+
+    .banner button {
+      background: #ffffff;
+      color: #6a3de8;
+      border: none;
+      padding: 14px 36px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .banner button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .banner button:active {
+      transform: translateY(0);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .banner h1 {
+        font-size: 2.2rem;
+      }
+
+      .banner p {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <h1>Build Your Future</h1>
+    <p>Join thousands of learners growing their coding skills</p>
+    <button>Get Started</button>
+  </div>
+</body>
+</html>

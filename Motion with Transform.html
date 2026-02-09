@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion with Transform</title>
+    <style>
+        @keyframes slideGrow {
+            from {
+                transform: translateX(-0px) scale(0.1);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+            }
+        }
+
+        .box {
+            width: 200px;
+            padding: 20px;
+            background-color: #f2f2f2;
+            border-radius: 10px;
+            animation: slideGrow 1s ease-out;
+            animation-delay: 500ms;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>Hello motion 👋</p>
+    </div>
+    </div>
+</body>
+</html>
